@@ -1,0 +1,600 @@
+{
+  "default_consts": {
+    "f_hf_est": 36,
+    "E_th": 0.018,
+    "s_eta": 18.0,
+    "f_hf": 15.0,
+    "s_hf": 2.5,
+    "f_p": 10.0,
+    "s_p": 2.0,
+    "c_p": 0.45,
+    "c_hf": 5.0,
+    "g_max": 0.96,
+    "soft_floor": 2.0,
+    "alpha_floor": 0.8,
+    "ma_ipen": 31,
+    "eps_ipen": 0.12,
+    "ma_i0lp": 25,
+    "ma_dx": 7,
+    "dx_gain": 4.0,
+    "ma_polar": 9,
+    "r_gate": 0.25,
+    "r_dwell": 0.15,
+    "kappa": 18.0,
+    "ma_kcl": 9,
+    "eps_ac": 0.05,
+    "eps_cf": 0.1,
+    "alpha_film": 0.35,
+    "beta_kcl": 0.65,
+    "beta_sens": 0.85
+  },
+  "all_minus20_consts": {
+    "f_hf_est": 29,
+    "E_th": 0.0144,
+    "s_eta": 14.4,
+    "f_hf": 12.0,
+    "s_hf": 2.0,
+    "f_p": 8.0,
+    "s_p": 1.6,
+    "c_p": 0.36,
+    "c_hf": 4.0,
+    "g_max": 0.768,
+    "soft_floor": 1.6,
+    "alpha_floor": 0.64,
+    "ma_ipen": 25,
+    "eps_ipen": 0.096,
+    "ma_i0lp": 21,
+    "ma_dx": 5,
+    "dx_gain": 3.2,
+    "ma_polar": 7,
+    "r_gate": 0.2,
+    "r_dwell": 0.12,
+    "kappa": 14.4,
+    "ma_kcl": 7,
+    "eps_ac": 0.04,
+    "eps_cf": 0.08,
+    "alpha_film": 0.28,
+    "beta_kcl": 0.52,
+    "beta_sens": 0.68
+  },
+  "all_plus20_consts": {
+    "f_hf_est": 43,
+    "E_th": 0.0216,
+    "s_eta": 21.6,
+    "f_hf": 18.0,
+    "s_hf": 3.0,
+    "f_p": 12.0,
+    "s_p": 2.4,
+    "c_p": 0.54,
+    "c_hf": 6.0,
+    "g_max": 0.99,
+    "soft_floor": 2.4,
+    "alpha_floor": 0.96,
+    "ma_ipen": 37,
+    "eps_ipen": 0.144,
+    "ma_i0lp": 31,
+    "ma_dx": 9,
+    "dx_gain": 4.8,
+    "ma_polar": 11,
+    "r_gate": 0.3,
+    "r_dwell": 0.18,
+    "kappa": 21.6,
+    "ma_kcl": 11,
+    "eps_ac": 0.06,
+    "eps_cf": 0.12,
+    "alpha_film": 0.42,
+    "beta_kcl": 0.78,
+    "beta_sens": 1.02
+  },
+  "infer_perturbation": {
+    "baseline": {
+      "H1": {
+        "mean": 89.04,
+        "std": 1.37
+      },
+      "H2": {
+        "mean": 78.74,
+        "std": 0.75
+      },
+      "H3": {
+        "mean": 73.91,
+        "std": 0.71
+      },
+      "Avg_Hard": {
+        "mean": 80.56,
+        "std": 0.67
+      },
+      "EMI_0dB": {
+        "mean": 70.43,
+        "std": 0.78
+      },
+      "Ext_6Task": {
+        "mean": 99.86,
+        "std": 0.12
+      },
+      "ITSC25": {
+        "mean": 99.2,
+        "std": 0.76
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_s1_m20": {
+      "H1": {
+        "mean": 88.96,
+        "std": 1.49
+      },
+      "H2": {
+        "mean": 78.63,
+        "std": 0.52
+      },
+      "H3": {
+        "mean": 73.91,
+        "std": 0.65
+      },
+      "Avg_Hard": {
+        "mean": 80.5,
+        "std": 0.68
+      },
+      "EMI_0dB": {
+        "mean": 70.26,
+        "std": 1.18
+      },
+      "Ext_6Task": {
+        "mean": 99.86,
+        "std": 0.12
+      },
+      "ITSC25": {
+        "mean": 99.2,
+        "std": 0.76
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_s1_p20": {
+      "H1": {
+        "mean": 89.07,
+        "std": 1.44
+      },
+      "H2": {
+        "mean": 78.8,
+        "std": 0.73
+      },
+      "H3": {
+        "mean": 73.89,
+        "std": 1.01
+      },
+      "Avg_Hard": {
+        "mean": 80.59,
+        "std": 0.68
+      },
+      "EMI_0dB": {
+        "mean": 70.23,
+        "std": 0.91
+      },
+      "Ext_6Task": {
+        "mean": 99.86,
+        "std": 0.12
+      },
+      "ITSC25": {
+        "mean": 99.2,
+        "std": 0.76
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_s2_m20": {
+      "H1": {
+        "mean": 90.68,
+        "std": 1.4
+      },
+      "H2": {
+        "mean": 79.2,
+        "std": 0.72
+      },
+      "H3": {
+        "mean": 73.74,
+        "std": 0.79
+      },
+      "Avg_Hard": {
+        "mean": 81.21,
+        "std": 0.71
+      },
+      "EMI_0dB": {
+        "mean": 69.14,
+        "std": 1.44
+      },
+      "Ext_6Task": {
+        "mean": 99.7,
+        "std": 0.25
+      },
+      "ITSC25": {
+        "mean": 99.2,
+        "std": 0.76
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_s2_p20": {
+      "H1": {
+        "mean": 86.46,
+        "std": 0.87
+      },
+      "H2": {
+        "mean": 77.63,
+        "std": 0.75
+      },
+      "H3": {
+        "mean": 73.6,
+        "std": 0.87
+      },
+      "Avg_Hard": {
+        "mean": 79.23,
+        "std": 0.54
+      },
+      "EMI_0dB": {
+        "mean": 70.4,
+        "std": 0.58
+      },
+      "Ext_6Task": {
+        "mean": 99.82,
+        "std": 0.2
+      },
+      "ITSC25": {
+        "mean": 98.9,
+        "std": 1.19
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_s3_m20": {
+      "H1": {
+        "mean": 89.14,
+        "std": 1.47
+      },
+      "H2": {
+        "mean": 78.4,
+        "std": 0.59
+      },
+      "H3": {
+        "mean": 73.6,
+        "std": 0.81
+      },
+      "Avg_Hard": {
+        "mean": 80.38,
+        "std": 0.7
+      },
+      "EMI_0dB": {
+        "mean": 69.94,
+        "std": 1.05
+      },
+      "Ext_6Task": {
+        "mean": 96.47,
+        "std": 7.01
+      },
+      "ITSC25": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "CTRev": {
+        "mean": 78.9,
+        "std": 42.07
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_s3_p20": {
+      "H1": {
+        "mean": 88.75,
+        "std": 1.32
+      },
+      "H2": {
+        "mean": 79.03,
+        "std": 0.91
+      },
+      "H3": {
+        "mean": 74.23,
+        "std": 0.79
+      },
+      "Avg_Hard": {
+        "mean": 80.67,
+        "std": 0.74
+      },
+      "EMI_0dB": {
+        "mean": 70.66,
+        "std": 0.69
+      },
+      "Ext_6Task": {
+        "mean": 99.17,
+        "std": 0.8
+      },
+      "ITSC25": {
+        "mean": 95.1,
+        "std": 4.87
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_all_m20": {
+      "H1": {
+        "mean": 90.89,
+        "std": 1.54
+      },
+      "H2": {
+        "mean": 78.69,
+        "std": 0.71
+      },
+      "H3": {
+        "mean": 73.57,
+        "std": 0.76
+      },
+      "Avg_Hard": {
+        "mean": 81.05,
+        "std": 0.71
+      },
+      "EMI_0dB": {
+        "mean": 69.34,
+        "std": 1.43
+      },
+      "Ext_6Task": {
+        "mean": 96.76,
+        "std": 6.76
+      },
+      "ITSC25": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "CTRev": {
+        "mean": 81.7,
+        "std": 40.64
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "infer_all_p20": {
+      "H1": {
+        "mean": 86.32,
+        "std": 0.9
+      },
+      "H2": {
+        "mean": 78.11,
+        "std": 0.88
+      },
+      "H3": {
+        "mean": 74.09,
+        "std": 0.85
+      },
+      "Avg_Hard": {
+        "mean": 79.51,
+        "std": 0.5
+      },
+      "EMI_0dB": {
+        "mean": 70.89,
+        "std": 0.79
+      },
+      "Ext_6Task": {
+        "mean": 99.18,
+        "std": 0.85
+      },
+      "ITSC25": {
+        "mean": 95.1,
+        "std": 5.09
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    }
+  },
+  "retrain_perturbation": {
+    "retrain_all_m20": {
+      "H1": {
+        "mean": 89.21,
+        "std": 1.99
+      },
+      "H2": {
+        "mean": 78.09,
+        "std": 0.84
+      },
+      "H3": {
+        "mean": 73.66,
+        "std": 0.59
+      },
+      "Avg_Hard": {
+        "mean": 80.32,
+        "std": 0.81
+      },
+      "EMI_0dB": {
+        "mean": 70.26,
+        "std": 0.83
+      },
+      "Ext_6Task": {
+        "mean": 99.77,
+        "std": 0.12
+      },
+      "ITSC25": {
+        "mean": 99.3,
+        "std": 0.84
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    },
+    "retrain_all_p20": {
+      "H1": {
+        "mean": 89.79,
+        "std": 1.21
+      },
+      "H2": {
+        "mean": 78.4,
+        "std": 0.51
+      },
+      "H3": {
+        "mean": 73.86,
+        "std": 0.29
+      },
+      "Avg_Hard": {
+        "mean": 80.68,
+        "std": 0.46
+      },
+      "EMI_0dB": {
+        "mean": 69.77,
+        "std": 1.16
+      },
+      "Ext_6Task": {
+        "mean": 99.66,
+        "std": 0.28
+      },
+      "ITSC25": {
+        "mean": 98.0,
+        "std": 1.73
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Pur": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "SPV_SAL20_Wr": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "PreFA_s42": [
+        0,
+        0
+      ]
+    }
+  },
+  "retrain_wall_s": 1878.7
+}

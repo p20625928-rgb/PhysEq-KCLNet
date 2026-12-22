@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+data/hard_invdg_benchmark.npz
+data/hard_invdg_28class.mat
+data/.*.reassembling

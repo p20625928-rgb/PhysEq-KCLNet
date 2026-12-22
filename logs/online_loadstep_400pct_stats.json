@@ -1,0 +1,52 @@
+{
+  "win_ms": 25.0,
+  "step_ms": 0.5,
+  "T0_ms": 12.5,
+  "emi_cfg": "10 dB AWGN + 1.5% 3x Impulsive EMI + 3us dead-time",
+  "case1_T1": {
+    "PhysEq_KCLNet": {
+      "pre_false_frames": 0,
+      "pre_total_frames": 240,
+      "pre_fpr_pct": 0.0,
+      "detection_delay_ms": 13.0,
+      "post_steady_acc_pct": 100.0
+    },
+    "DANN": {
+      "pre_false_frames": 25,
+      "pre_total_frames": 240,
+      "pre_fpr_pct": 10.42,
+      "detection_delay_ms": 3.5,
+      "post_steady_acc_pct": 100.0
+    },
+    "ResNet1D": {
+      "pre_false_frames": 73,
+      "pre_total_frames": 240,
+      "pre_fpr_pct": 30.42,
+      "detection_delay_ms": 5.0,
+      "post_steady_acc_pct": 100.0
+    }
+  },
+  "case2_T1_T4": {
+    "PhysEq_KCLNet": {
+      "pre_false_frames": 0,
+      "pre_total_frames": 240,
+      "pre_fpr_pct": 0.0,
+      "detection_delay_ms": 15.0,
+      "post_steady_acc_pct": 98.82
+    },
+    "DANN": {
+      "pre_false_frames": 8,
+      "pre_total_frames": 240,
+      "pre_fpr_pct": 3.33,
+      "detection_delay_ms": 14.5,
+      "post_steady_acc_pct": 100.0
+    },
+    "ResNet1D": {
+      "pre_false_frames": 78,
+      "pre_total_frames": 240,
+      "pre_fpr_pct": 32.5,
+      "detection_delay_ms": 14.0,
+      "post_steady_acc_pct": 100.0
+    }
+  }
+}

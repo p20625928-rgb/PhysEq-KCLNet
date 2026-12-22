@@ -1,0 +1,2525 @@
+{
+  "sweeps": {
+    "lambda_kcl": [
+      {
+        "value": 0.0,
+        "is_default": false,
+        "cfg": "lambda_kcl__0p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.21,
+          "std": 1.08
+        },
+        "H2": {
+          "mean": 79.26,
+          "std": 0.71
+        },
+        "H3": {
+          "mean": 74.43,
+          "std": 1.13
+        },
+        "EMI_0dB": {
+          "mean": 70.49,
+          "std": 1.26
+        },
+        "Avg_Hard": {
+          "mean": 80.97,
+          "std": 0.66
+        },
+        "Avg_F1": {
+          "mean": 81.14,
+          "std": 0.62
+        },
+        "Ext_6Task": {
+          "mean": 99.67,
+          "std": 0.31
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 98.1,
+            "std": 1.85
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.9,
+            "std": 0.22
+          },
+          "Macro_6Task": {
+            "mean": 99.67,
+            "std": 0.31
+          },
+          "HIL_DAQ": {
+            "mean": 74.21,
+            "std": 5.14
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 0.2,
+        "is_default": false,
+        "cfg": "lambda_kcl__0p2",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.79,
+          "std": 1.4
+        },
+        "H2": {
+          "mean": 78.6,
+          "std": 0.54
+        },
+        "H3": {
+          "mean": 74.34,
+          "std": 0.77
+        },
+        "EMI_0dB": {
+          "mean": 70.29,
+          "std": 0.74
+        },
+        "Avg_Hard": {
+          "mean": 80.58,
+          "std": 0.45
+        },
+        "Avg_F1": {
+          "mean": 80.76,
+          "std": 0.52
+        },
+        "Ext_6Task": {
+          "mean": 99.81,
+          "std": 0.24
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 98.9,
+            "std": 1.47
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.81,
+            "std": 0.24
+          },
+          "HIL_DAQ": {
+            "mean": 73.14,
+            "std": 7.83
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 0.4,
+        "is_default": true,
+        "cfg": "baseline",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.04,
+          "std": 1.37
+        },
+        "H2": {
+          "mean": 78.74,
+          "std": 0.75
+        },
+        "H3": {
+          "mean": 73.91,
+          "std": 0.71
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.78
+        },
+        "Avg_Hard": {
+          "mean": 80.56,
+          "std": 0.67
+        },
+        "Avg_F1": {
+          "mean": 80.73,
+          "std": 0.71
+        },
+        "Ext_6Task": {
+          "mean": 99.86,
+          "std": 0.12
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.2,
+            "std": 0.76
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.86,
+            "std": 0.12
+          },
+          "HIL_DAQ": {
+            "mean": 74.25,
+            "std": 5.4
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.69
+          }
+        }
+      },
+      {
+        "value": 0.8,
+        "is_default": false,
+        "cfg": "lambda_kcl__0p8",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.64,
+          "std": 1.89
+        },
+        "H2": {
+          "mean": 78.49,
+          "std": 0.69
+        },
+        "H3": {
+          "mean": 73.94,
+          "std": 0.62
+        },
+        "EMI_0dB": {
+          "mean": 70.69,
+          "std": 0.82
+        },
+        "Avg_Hard": {
+          "mean": 80.36,
+          "std": 0.75
+        },
+        "Avg_F1": {
+          "mean": 80.56,
+          "std": 0.77
+        },
+        "Ext_6Task": {
+          "mean": 99.79,
+          "std": 0.18
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 98.8,
+            "std": 1.15
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.95,
+            "std": 0.11
+          },
+          "Macro_6Task": {
+            "mean": 99.79,
+            "std": 0.18
+          },
+          "HIL_DAQ": {
+            "mean": 74.88,
+            "std": 6.25
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 1.2,
+        "is_default": false,
+        "cfg": "lambda_kcl__1p2",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.39,
+          "std": 2.07
+        },
+        "H2": {
+          "mean": 78.69,
+          "std": 1.35
+        },
+        "H3": {
+          "mean": 74.0,
+          "std": 0.7
+        },
+        "EMI_0dB": {
+          "mean": 70.94,
+          "std": 0.72
+        },
+        "Avg_Hard": {
+          "mean": 80.69,
+          "std": 1.26
+        },
+        "Avg_F1": {
+          "mean": 80.87,
+          "std": 1.24
+        },
+        "Ext_6Task": {
+          "mean": 99.81,
+          "std": 0.24
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 98.9,
+            "std": 1.47
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.81,
+            "std": 0.24
+          },
+          "HIL_DAQ": {
+            "mean": 73.76,
+            "std": 6.5
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      }
+    ],
+    "lambda_supcon": [
+      {
+        "value": 0.0,
+        "is_default": false,
+        "cfg": "lambda_supcon__0p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.36,
+          "std": 1.91
+        },
+        "H2": {
+          "mean": 78.17,
+          "std": 0.91
+        },
+        "H3": {
+          "mean": 73.4,
+          "std": 0.62
+        },
+        "EMI_0dB": {
+          "mean": 69.77,
+          "std": 0.85
+        },
+        "Avg_Hard": {
+          "mean": 80.31,
+          "std": 0.83
+        },
+        "Avg_F1": {
+          "mean": 80.58,
+          "std": 0.8
+        },
+        "Ext_6Task": {
+          "mean": 99.79,
+          "std": 0.24
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 98.9,
+            "std": 1.47
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.85,
+            "std": 0.28
+          },
+          "Macro_6Task": {
+            "mean": 99.79,
+            "std": 0.24
+          },
+          "HIL_DAQ": {
+            "mean": 69.27,
+            "std": 8.26
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 0.15,
+        "is_default": false,
+        "cfg": "lambda_supcon__0p15",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.21,
+          "std": 1.66
+        },
+        "H2": {
+          "mean": 78.17,
+          "std": 0.61
+        },
+        "H3": {
+          "mean": 73.86,
+          "std": 0.54
+        },
+        "EMI_0dB": {
+          "mean": 70.31,
+          "std": 0.37
+        },
+        "Avg_Hard": {
+          "mean": 80.41,
+          "std": 0.78
+        },
+        "Avg_F1": {
+          "mean": 80.65,
+          "std": 0.77
+        },
+        "Ext_6Task": {
+          "mean": 99.86,
+          "std": 0.15
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.2,
+            "std": 0.91
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.86,
+            "std": 0.15
+          },
+          "HIL_DAQ": {
+            "mean": 72.2,
+            "std": 7.08
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 0.3,
+        "is_default": true,
+        "cfg": "baseline",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.04,
+          "std": 1.37
+        },
+        "H2": {
+          "mean": 78.74,
+          "std": 0.75
+        },
+        "H3": {
+          "mean": 73.91,
+          "std": 0.71
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.78
+        },
+        "Avg_Hard": {
+          "mean": 80.56,
+          "std": 0.67
+        },
+        "Avg_F1": {
+          "mean": 80.73,
+          "std": 0.71
+        },
+        "Ext_6Task": {
+          "mean": 99.86,
+          "std": 0.12
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.2,
+            "std": 0.76
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.86,
+            "std": 0.12
+          },
+          "HIL_DAQ": {
+            "mean": 74.25,
+            "std": 5.4
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.69
+          }
+        }
+      },
+      {
+        "value": 0.6,
+        "is_default": false,
+        "cfg": "lambda_supcon__0p6",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.14,
+          "std": 1.6
+        },
+        "H2": {
+          "mean": 78.74,
+          "std": 0.84
+        },
+        "H3": {
+          "mean": 74.34,
+          "std": 0.39
+        },
+        "EMI_0dB": {
+          "mean": 71.29,
+          "std": 0.86
+        },
+        "Avg_Hard": {
+          "mean": 80.74,
+          "std": 0.64
+        },
+        "Avg_F1": {
+          "mean": 80.91,
+          "std": 0.6
+        },
+        "Ext_6Task": {
+          "mean": 99.59,
+          "std": 0.28
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 97.7,
+            "std": 1.75
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.83,
+            "std": 0.26
+          },
+          "Macro_6Task": {
+            "mean": 99.59,
+            "std": 0.28
+          },
+          "HIL_DAQ": {
+            "mean": 77.64,
+            "std": 5.64
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 1.0,
+        "is_default": false,
+        "cfg": "lambda_supcon__1p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.75,
+          "std": 1.53
+        },
+        "H2": {
+          "mean": 79.03,
+          "std": 0.66
+        },
+        "H3": {
+          "mean": 74.29,
+          "std": 1.13
+        },
+        "EMI_0dB": {
+          "mean": 70.69,
+          "std": 1.15
+        },
+        "Avg_Hard": {
+          "mean": 80.69,
+          "std": 0.98
+        },
+        "Avg_F1": {
+          "mean": 80.86,
+          "std": 1.0
+        },
+        "Ext_6Task": {
+          "mean": 99.53,
+          "std": 0.45
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 97.4,
+            "std": 2.41
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.75,
+            "std": 0.47
+          },
+          "Macro_6Task": {
+            "mean": 99.53,
+            "std": 0.45
+          },
+          "HIL_DAQ": {
+            "mean": 79.33,
+            "std": 3.27
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 97.23
+          }
+        }
+      }
+    ],
+    "lambda_eqkl": [
+      {
+        "value": 0.0,
+        "is_default": false,
+        "cfg": "lambda_eqkl__0p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.14,
+          "std": 2.29
+        },
+        "H2": {
+          "mean": 78.26,
+          "std": 1.09
+        },
+        "H3": {
+          "mean": 73.34,
+          "std": 0.88
+        },
+        "EMI_0dB": {
+          "mean": 70.06,
+          "std": 1.13
+        },
+        "Avg_Hard": {
+          "mean": 80.25,
+          "std": 1.04
+        },
+        "Avg_F1": {
+          "mean": 80.44,
+          "std": 0.97
+        },
+        "Ext_6Task": {
+          "mean": 99.95,
+          "std": 0.04
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.8,
+            "std": 0.27
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.92,
+            "std": 0.18
+          },
+          "Macro_6Task": {
+            "mean": 99.95,
+            "std": 0.04
+          },
+          "HIL_DAQ": {
+            "mean": 74.52,
+            "std": 5.87
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 0.1,
+        "is_default": false,
+        "cfg": "lambda_eqkl__0p1",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.0,
+          "std": 1.46
+        },
+        "H2": {
+          "mean": 78.06,
+          "std": 0.83
+        },
+        "H3": {
+          "mean": 73.57,
+          "std": 0.65
+        },
+        "EMI_0dB": {
+          "mean": 70.17,
+          "std": 0.96
+        },
+        "Avg_Hard": {
+          "mean": 80.21,
+          "std": 0.69
+        },
+        "Avg_F1": {
+          "mean": 80.4,
+          "std": 0.67
+        },
+        "Ext_6Task": {
+          "mean": 99.84,
+          "std": 0.29
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.1,
+            "std": 1.75
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.84,
+            "std": 0.29
+          },
+          "HIL_DAQ": {
+            "mean": 74.39,
+            "std": 8.3
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 0.25,
+        "is_default": true,
+        "cfg": "baseline",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.04,
+          "std": 1.37
+        },
+        "H2": {
+          "mean": 78.74,
+          "std": 0.75
+        },
+        "H3": {
+          "mean": 73.91,
+          "std": 0.71
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.78
+        },
+        "Avg_Hard": {
+          "mean": 80.56,
+          "std": 0.67
+        },
+        "Avg_F1": {
+          "mean": 80.73,
+          "std": 0.71
+        },
+        "Ext_6Task": {
+          "mean": 99.86,
+          "std": 0.12
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.2,
+            "std": 0.76
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.86,
+            "std": 0.12
+          },
+          "HIL_DAQ": {
+            "mean": 74.25,
+            "std": 5.4
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.69
+          }
+        }
+      },
+      {
+        "value": 0.5,
+        "is_default": false,
+        "cfg": "lambda_eqkl__0p5",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.75,
+          "std": 1.65
+        },
+        "H2": {
+          "mean": 78.4,
+          "std": 0.89
+        },
+        "H3": {
+          "mean": 74.31,
+          "std": 0.84
+        },
+        "EMI_0dB": {
+          "mean": 70.77,
+          "std": 1.02
+        },
+        "Avg_Hard": {
+          "mean": 80.49,
+          "std": 0.48
+        },
+        "Avg_F1": {
+          "mean": 80.71,
+          "std": 0.49
+        },
+        "Ext_6Task": {
+          "mean": 99.72,
+          "std": 0.42
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 98.5,
+            "std": 2.55
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.83,
+            "std": 0.32
+          },
+          "Macro_6Task": {
+            "mean": 99.72,
+            "std": 0.42
+          },
+          "HIL_DAQ": {
+            "mean": 74.79,
+            "std": 6.47
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.08
+          }
+        }
+      },
+      {
+        "value": 1.0,
+        "is_default": false,
+        "cfg": "lambda_eqkl__1p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.11,
+          "std": 1.43
+        },
+        "H2": {
+          "mean": 78.63,
+          "std": 0.59
+        },
+        "H3": {
+          "mean": 74.17,
+          "std": 0.83
+        },
+        "EMI_0dB": {
+          "mean": 70.71,
+          "std": 0.92
+        },
+        "Avg_Hard": {
+          "mean": 80.3,
+          "std": 0.46
+        },
+        "Avg_F1": {
+          "mean": 80.46,
+          "std": 0.48
+        },
+        "Ext_6Task": {
+          "mean": 99.6,
+          "std": 0.51
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 97.7,
+            "std": 3.11
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.9,
+            "std": 0.19
+          },
+          "Macro_6Task": {
+            "mean": 99.6,
+            "std": 0.51
+          },
+          "HIL_DAQ": {
+            "mean": 74.21,
+            "std": 9.49
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.08
+          }
+        }
+      }
+    ],
+    "polar_bins": [
+      {
+        "value": 12,
+        "is_default": false,
+        "cfg": "polar_bins__12",
+        "n_seeds": 5,
+        "n_params": 260570,
+        "H1": {
+          "mean": 88.46,
+          "std": 0.74
+        },
+        "H2": {
+          "mean": 77.83,
+          "std": 0.63
+        },
+        "H3": {
+          "mean": 74.09,
+          "std": 0.59
+        },
+        "EMI_0dB": {
+          "mean": 70.6,
+          "std": 0.43
+        },
+        "Avg_Hard": {
+          "mean": 80.13,
+          "std": 0.59
+        },
+        "Avg_F1": {
+          "mean": 80.34,
+          "std": 0.48
+        },
+        "Ext_6Task": {
+          "mean": 99.93,
+          "std": 0.11
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.6,
+            "std": 0.65
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "Macro_6Task": {
+            "mean": 99.93,
+            "std": 0.11
+          },
+          "HIL_DAQ": {
+            "mean": 73.94,
+            "std": 4.83
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.69
+          }
+        }
+      },
+      {
+        "value": 24,
+        "is_default": false,
+        "cfg": "polar_bins__24",
+        "n_seeds": 5,
+        "n_params": 274394,
+        "H1": {
+          "mean": 88.96,
+          "std": 0.9
+        },
+        "H2": {
+          "mean": 78.63,
+          "std": 0.44
+        },
+        "H3": {
+          "mean": 72.51,
+          "std": 0.36
+        },
+        "EMI_0dB": {
+          "mean": 68.46,
+          "std": 0.31
+        },
+        "Avg_Hard": {
+          "mean": 80.04,
+          "std": 0.52
+        },
+        "Avg_F1": {
+          "mean": 80.32,
+          "std": 0.47
+        },
+        "Ext_6Task": {
+          "mean": 99.93,
+          "std": 0.15
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.6,
+            "std": 0.89
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.96,
+            "std": 0.04
+          },
+          "Macro_6Task": {
+            "mean": 99.93,
+            "std": 0.15
+          },
+          "HIL_DAQ": {
+            "mean": 71.67,
+            "std": 6.29
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.38
+          }
+        }
+      },
+      {
+        "value": 36,
+        "is_default": true,
+        "cfg": "baseline",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.04,
+          "std": 1.37
+        },
+        "H2": {
+          "mean": 78.74,
+          "std": 0.75
+        },
+        "H3": {
+          "mean": 73.91,
+          "std": 0.71
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.78
+        },
+        "Avg_Hard": {
+          "mean": 80.56,
+          "std": 0.67
+        },
+        "Avg_F1": {
+          "mean": 80.73,
+          "std": 0.71
+        },
+        "Ext_6Task": {
+          "mean": 99.86,
+          "std": 0.12
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.2,
+            "std": 0.76
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.86,
+            "std": 0.12
+          },
+          "HIL_DAQ": {
+            "mean": 74.25,
+            "std": 5.4
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.69
+          }
+        }
+      },
+      {
+        "value": 48,
+        "is_default": false,
+        "cfg": "polar_bins__48",
+        "n_seeds": 5,
+        "n_params": 302042,
+        "H1": {
+          "mean": 89.0,
+          "std": 1.03
+        },
+        "H2": {
+          "mean": 78.17,
+          "std": 0.43
+        },
+        "H3": {
+          "mean": 73.26,
+          "std": 0.42
+        },
+        "EMI_0dB": {
+          "mean": 69.94,
+          "std": 0.74
+        },
+        "Avg_Hard": {
+          "mean": 80.14,
+          "std": 0.58
+        },
+        "Avg_F1": {
+          "mean": 80.38,
+          "std": 0.54
+        },
+        "Ext_6Task": {
+          "mean": 99.89,
+          "std": 0.13
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.6,
+            "std": 0.65
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 99.8,
+            "std": 0.45
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.95,
+            "std": 0.09
+          },
+          "Macro_6Task": {
+            "mean": 99.89,
+            "std": 0.13
+          },
+          "HIL_DAQ": {
+            "mean": 77.91,
+            "std": 2.64
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.08
+          }
+        }
+      },
+      {
+        "value": 72,
+        "is_default": false,
+        "cfg": "polar_bins__72",
+        "n_seeds": 5,
+        "n_params": 329690,
+        "H1": {
+          "mean": 88.0,
+          "std": 1.8
+        },
+        "H2": {
+          "mean": 78.46,
+          "std": 0.44
+        },
+        "H3": {
+          "mean": 73.6,
+          "std": 1.03
+        },
+        "EMI_0dB": {
+          "mean": 70.29,
+          "std": 0.68
+        },
+        "Avg_Hard": {
+          "mean": 80.02,
+          "std": 0.89
+        },
+        "Avg_F1": {
+          "mean": 80.26,
+          "std": 0.88
+        },
+        "Ext_6Task": {
+          "mean": 99.83,
+          "std": 0.22
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.4,
+            "std": 1.34
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.61,
+            "std": 0.68
+          },
+          "Macro_6Task": {
+            "mean": 99.83,
+            "std": 0.22
+          },
+          "HIL_DAQ": {
+            "mean": 78.13,
+            "std": 1.51
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      }
+    ],
+    "polar_kappa": [
+      {
+        "value": 6.0,
+        "is_default": false,
+        "cfg": "polar_kappa__6p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.43,
+          "std": 1.43
+        },
+        "H2": {
+          "mean": 78.23,
+          "std": 0.62
+        },
+        "H3": {
+          "mean": 74.14,
+          "std": 0.44
+        },
+        "EMI_0dB": {
+          "mean": 70.26,
+          "std": 0.59
+        },
+        "Avg_Hard": {
+          "mean": 80.27,
+          "std": 0.62
+        },
+        "Avg_F1": {
+          "mean": 80.52,
+          "std": 0.62
+        },
+        "Ext_6Task": {
+          "mean": 99.89,
+          "std": 0.11
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.7,
+            "std": 0.45
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.65,
+            "std": 0.32
+          },
+          "Macro_6Task": {
+            "mean": 99.89,
+            "std": 0.11
+          },
+          "HIL_DAQ": {
+            "mean": 73.54,
+            "std": 5.81
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.38
+          }
+        }
+      },
+      {
+        "value": 12.0,
+        "is_default": false,
+        "cfg": "polar_kappa__12p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.04,
+          "std": 1.23
+        },
+        "H2": {
+          "mean": 78.46,
+          "std": 0.63
+        },
+        "H3": {
+          "mean": 73.86,
+          "std": 0.69
+        },
+        "EMI_0dB": {
+          "mean": 70.51,
+          "std": 1.04
+        },
+        "Avg_Hard": {
+          "mean": 80.45,
+          "std": 0.8
+        },
+        "Avg_F1": {
+          "mean": 80.69,
+          "std": 0.76
+        },
+        "Ext_6Task": {
+          "mean": 99.81,
+          "std": 0.2
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.4,
+            "std": 0.82
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.43,
+            "std": 0.79
+          },
+          "Macro_6Task": {
+            "mean": 99.81,
+            "std": 0.2
+          },
+          "HIL_DAQ": {
+            "mean": 75.55,
+            "std": 5.01
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 18.0,
+        "is_default": true,
+        "cfg": "baseline",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.04,
+          "std": 1.37
+        },
+        "H2": {
+          "mean": 78.74,
+          "std": 0.75
+        },
+        "H3": {
+          "mean": 73.91,
+          "std": 0.71
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.78
+        },
+        "Avg_Hard": {
+          "mean": 80.56,
+          "std": 0.67
+        },
+        "Avg_F1": {
+          "mean": 80.73,
+          "std": 0.71
+        },
+        "Ext_6Task": {
+          "mean": 99.86,
+          "std": 0.12
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.2,
+            "std": 0.76
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.86,
+            "std": 0.12
+          },
+          "HIL_DAQ": {
+            "mean": 74.25,
+            "std": 5.4
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.69
+          }
+        }
+      },
+      {
+        "value": 24.0,
+        "is_default": false,
+        "cfg": "polar_kappa__24p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 87.79,
+          "std": 0.9
+        },
+        "H2": {
+          "mean": 77.69,
+          "std": 0.87
+        },
+        "H3": {
+          "mean": 73.69,
+          "std": 0.4
+        },
+        "EMI_0dB": {
+          "mean": 70.6,
+          "std": 0.87
+        },
+        "Avg_Hard": {
+          "mean": 79.72,
+          "std": 0.59
+        },
+        "Avg_F1": {
+          "mean": 79.92,
+          "std": 0.53
+        },
+        "Ext_6Task": {
+          "mean": 99.89,
+          "std": 0.08
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.6,
+            "std": 0.42
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.73,
+            "std": 0.32
+          },
+          "Macro_6Task": {
+            "mean": 99.89,
+            "std": 0.08
+          },
+          "HIL_DAQ": {
+            "mean": 75.86,
+            "std": 3.98
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 36.0,
+        "is_default": false,
+        "cfg": "polar_kappa__36p0",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 87.93,
+          "std": 1.62
+        },
+        "H2": {
+          "mean": 77.06,
+          "std": 0.58
+        },
+        "H3": {
+          "mean": 73.49,
+          "std": 0.86
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.98
+        },
+        "Avg_Hard": {
+          "mean": 79.49,
+          "std": 0.73
+        },
+        "Avg_F1": {
+          "mean": 79.66,
+          "std": 0.76
+        },
+        "Ext_6Task": {
+          "mean": 99.48,
+          "std": 0.43
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 98.1,
+            "std": 1.95
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 98.75,
+            "std": 2.22
+          },
+          "Macro_6Task": {
+            "mean": 99.48,
+            "std": 0.43
+          },
+          "HIL_DAQ": {
+            "mean": 77.77,
+            "std": 4.07
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      }
+    ],
+    "med_k": [
+      {
+        "value": 1,
+        "is_default": false,
+        "cfg": "med_k__1",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 90.14,
+          "std": 2.16
+        },
+        "H2": {
+          "mean": 78.71,
+          "std": 0.81
+        },
+        "H3": {
+          "mean": 72.54,
+          "std": 0.66
+        },
+        "EMI_0dB": {
+          "mean": 68.51,
+          "std": 1.36
+        },
+        "Avg_Hard": {
+          "mean": 80.47,
+          "std": 0.98
+        },
+        "Avg_F1": {
+          "mean": 80.54,
+          "std": 0.97
+        },
+        "Ext_6Task": {
+          "mean": 99.77,
+          "std": 0.22
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.0,
+            "std": 1.41
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.6,
+            "std": 0.9
+          },
+          "Macro_6Task": {
+            "mean": 99.77,
+            "std": 0.22
+          },
+          "HIL_DAQ": {
+            "mean": 77.86,
+            "std": 5.41
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 3,
+            "pre_tot": 240,
+            "op_acc": 99.08
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 3,
+        "is_default": false,
+        "cfg": "med_k__3",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.18,
+          "std": 2.19
+        },
+        "H2": {
+          "mean": 78.8,
+          "std": 0.66
+        },
+        "H3": {
+          "mean": 73.51,
+          "std": 0.48
+        },
+        "EMI_0dB": {
+          "mean": 70.97,
+          "std": 1.02
+        },
+        "Avg_Hard": {
+          "mean": 80.5,
+          "std": 0.8
+        },
+        "Avg_F1": {
+          "mean": 80.63,
+          "std": 0.79
+        },
+        "Ext_6Task": {
+          "mean": 99.88,
+          "std": 0.09
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.4,
+            "std": 0.65
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.85,
+            "std": 0.33
+          },
+          "Macro_6Task": {
+            "mean": 99.88,
+            "std": 0.09
+          },
+          "HIL_DAQ": {
+            "mean": 75.55,
+            "std": 5.98
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 5,
+        "is_default": true,
+        "cfg": "baseline",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 89.04,
+          "std": 1.37
+        },
+        "H2": {
+          "mean": 78.74,
+          "std": 0.75
+        },
+        "H3": {
+          "mean": 73.91,
+          "std": 0.71
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.78
+        },
+        "Avg_Hard": {
+          "mean": 80.56,
+          "std": 0.67
+        },
+        "Avg_F1": {
+          "mean": 80.73,
+          "std": 0.71
+        },
+        "Ext_6Task": {
+          "mean": 99.86,
+          "std": 0.12
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.2,
+            "std": 0.76
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.86,
+            "std": 0.12
+          },
+          "HIL_DAQ": {
+            "mean": 74.25,
+            "std": 5.4
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 99.69
+          }
+        }
+      },
+      {
+        "value": 7,
+        "is_default": false,
+        "cfg": "med_k__7",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.46,
+          "std": 1.58
+        },
+        "H2": {
+          "mean": 78.4,
+          "std": 0.88
+        },
+        "H3": {
+          "mean": 74.09,
+          "std": 0.81
+        },
+        "EMI_0dB": {
+          "mean": 70.49,
+          "std": 0.88
+        },
+        "Avg_Hard": {
+          "mean": 80.32,
+          "std": 0.93
+        },
+        "Avg_F1": {
+          "mean": 80.52,
+          "std": 0.93
+        },
+        "Ext_6Task": {
+          "mean": 99.91,
+          "std": 0.08
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.5,
+            "std": 0.5
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.96,
+            "std": 0.06
+          },
+          "Macro_6Task": {
+            "mean": 99.91,
+            "std": 0.08
+          },
+          "HIL_DAQ": {
+            "mean": 73.45,
+            "std": 5.14
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      },
+      {
+        "value": 9,
+        "is_default": false,
+        "cfg": "med_k__9",
+        "n_seeds": 5,
+        "n_params": 288218,
+        "H1": {
+          "mean": 88.36,
+          "std": 1.37
+        },
+        "H2": {
+          "mean": 78.49,
+          "std": 1.09
+        },
+        "H3": {
+          "mean": 74.14,
+          "std": 0.58
+        },
+        "EMI_0dB": {
+          "mean": 70.43,
+          "std": 0.77
+        },
+        "Avg_Hard": {
+          "mean": 80.33,
+          "std": 0.93
+        },
+        "Avg_F1": {
+          "mean": 80.49,
+          "std": 0.92
+        },
+        "Ext_6Task": {
+          "mean": 99.47,
+          "std": 0.93
+        },
+        "Ext": {
+          "GPVS": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "ITSC25": {
+            "mean": 99.4,
+            "std": 1.08
+          },
+          "KAIST25": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "CTRev": {
+            "mean": 97.5,
+            "std": 5.59
+          },
+          "HIL_HltGrid": {
+            "mean": 100.0,
+            "std": 0.0
+          },
+          "HIL_OpenPh3": {
+            "mean": 99.94,
+            "std": 0.13
+          },
+          "Macro_6Task": {
+            "mean": 99.47,
+            "std": 0.93
+          },
+          "HIL_DAQ": {
+            "mean": 71.49,
+            "std": 6.54
+          }
+        },
+        "Online_400Step_s42": {
+          "T1": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          },
+          "T1_T4": {
+            "pre_fa": 0,
+            "pre_tot": 240,
+            "op_acc": 100.0
+          }
+        }
+      }
+    ]
+  },
+  "baseline": {
+    "cfg": "baseline",
+    "n_seeds": 5,
+    "n_params": 288218,
+    "H1": {
+      "mean": 89.04,
+      "std": 1.37
+    },
+    "H2": {
+      "mean": 78.74,
+      "std": 0.75
+    },
+    "H3": {
+      "mean": 73.91,
+      "std": 0.71
+    },
+    "EMI_0dB": {
+      "mean": 70.43,
+      "std": 0.78
+    },
+    "Avg_Hard": {
+      "mean": 80.56,
+      "std": 0.67
+    },
+    "Avg_F1": {
+      "mean": 80.73,
+      "std": 0.71
+    },
+    "Ext_6Task": {
+      "mean": 99.86,
+      "std": 0.12
+    },
+    "Ext": {
+      "GPVS": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "ITSC25": {
+        "mean": 99.2,
+        "std": 0.76
+      },
+      "KAIST25": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "CTRev": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "HIL_HltGrid": {
+        "mean": 100.0,
+        "std": 0.0
+      },
+      "HIL_OpenPh3": {
+        "mean": 99.94,
+        "std": 0.13
+      },
+      "Macro_6Task": {
+        "mean": 99.86,
+        "std": 0.12
+      },
+      "HIL_DAQ": {
+        "mean": 74.25,
+        "std": 5.4
+      }
+    },
+    "Online_400Step_s42": {
+      "T1": {
+        "pre_fa": 0,
+        "pre_tot": 240,
+        "op_acc": 100.0
+      },
+      "T1_T4": {
+        "pre_fa": 0,
+        "pre_tot": 240,
+        "op_acc": 99.69
+      }
+    }
+  }
+}

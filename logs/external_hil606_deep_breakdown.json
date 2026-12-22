@@ -1,0 +1,376 @@
+{
+  "KCL-Rule (Raw)": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.0,
+      0.0
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      60.41257367387033,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      53.7328094302554,
+      0.0
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      80.20628683693516,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      100.0,
+      0.0
+    ]
+  },
+  "KCL-Rule+MedLP": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.0,
+      0.0
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      24.11591355599214,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      5.943025540275049,
+      0.0
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      62.05795677799607,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      100.0,
+      0.0
+    ]
+  },
+  "Park-Polar": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.7126948775055679,
+      0.3659616197139195
+    ],
+    "GridDist_Hlt": [
+      99.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      99.90176817288801,
+      0.08507125773914255
+    ],
+    "OpenPh_Exact_3Leg": [
+      99.52848722986246,
+      0.17225616814096403
+    ],
+    "OpenPh_Sensor_FA": [
+      0.09823182711198428,
+      0.08507125773913936
+    ],
+    "Balanced_Macro": [
+      99.700884086444,
+      0.042535628869571275
+    ],
+    "NegSeq_Pred0": [
+      0.06666666666666668,
+      0.149071198499986
+    ]
+  },
+  "Liu-TransNet": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.22271714922048996,
+      0.15748480650034466
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      93.06483300589392,
+      4.1055733311113825
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      98.13333333333333,
+      3.6408179789101767
+    ]
+  },
+  "STLNet-SymAug": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.044543429844097995,
+      0.09960213708239597
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      31.9,
+      11.541350777867283
+    ]
+  },
+  "WDCNN": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.0,
+      0.0
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      99.9803536345776,
+      0.04393060859528239
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      58.53333333333334,
+      16.174139166514482
+    ]
+  },
+  "ResNet1D": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.08908685968819599,
+      0.12198720657130648
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      96.8467583497053,
+      3.595942374953981
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      93.26666666666668,
+      6.097130472607587
+    ]
+  },
+  "MK-MMD": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.0,
+      0.0
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      96.95481335952849,
+      3.4577045003532465
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      93.33333333333334,
+      5.458174297937607
+    ]
+  },
+  "Deep-CORAL": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.26726057906458794,
+      0.3984085483295839
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      96.35559921414539,
+      3.5194902273636846
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      97.6,
+      2.219234102117215
+    ]
+  },
+  "DANN": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.22271714922048996,
+      0.3149696130006894
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      96.7878192534381,
+      3.0540068094903083
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      96.56666666666668,
+      3.4310672133058273
+    ]
+  },
+  "PhysEq-KCLNet": {
+    "Hlt_Clean": [
+      100.0,
+      0.0
+    ],
+    "Hlt_Glitch": [
+      0.7126948775055679,
+      0.7285268255588474
+    ],
+    "GridDist_Hlt": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Macro_Switch": [
+      100.0,
+      0.0
+    ],
+    "OpenPh_Exact_3Leg": [
+      99.9410609037328,
+      0.1317918257858408
+    ],
+    "OpenPh_Sensor_FA": [
+      0.0,
+      0.0
+    ],
+    "Balanced_Macro": [
+      100.0,
+      0.0
+    ],
+    "NegSeq_Pred0": [
+      100.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+Verified Reproducibility Environment
+====================================
+OS       : Windows (x86_64)
+CPU      : Intel Core i5-10500H (4 threads, FP32, B=1 latency benchmark)
+PyTorch  : 2.14.0+cpu
+Seeds    : [42, 102, 202, 302, 402]
+Precision: FP32 (CPU deterministic inference)

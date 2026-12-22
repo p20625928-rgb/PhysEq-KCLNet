@@ -1,0 +1,64 @@
+{
+  "note": "Third-party public datasets are not redistributed; download directly from official DOIs and run src/eval_external.py.",
+  "platforms": [
+    {
+      "name": "GPVS-Faults",
+      "doi_or_url": "https://doi.org/10.17632/n76t439f65.1",
+      "sampling_hz": 10000,
+      "window_ms": 25,
+      "windows": 300,
+      "protocol": "Steady post-injection slices from F0M/L (2.0-13.5 s, Class 0, n=120), F1L (8.8-12.8 s, Classes 1-21, n=60; F1M excluded due to hardware overcurrent trip at 10.42 s), and F2M/L (8.9-14.0 s, Classes 22-27, n=120)."
+    },
+    {
+      "name": "ITSC Induction Motor",
+      "doi_or_url": "https://doi.org/10.1016/j.measurement.2023.113680",
+      "sampling_hz": 1000,
+      "window_ms": [
+        25,
+        33
+      ],
+      "windows": 200,
+      "protocol": "5 healthy runs (ITSC_HLT), stride 100 pts over [0.5, 4.5) s (40 windows/run), evaluated for Class-0 specificity under native SCT013 CT imbalance (raw i0_rms=0.223 p.u.)."
+    },
+    {
+      "name": "KAIST 100-kHz PMSMs",
+      "doi_or_url": "https://doi.org/10.1016/j.dib.2023.108952",
+      "sampling_hz": 100000,
+      "decimation": "5x without pre-filtering (->20 kHz)",
+      "window_ms": [
+        25,
+        10
+      ],
+      "windows": {
+        "healthy_aligned": 300,
+        "ood_ct_reversed": 200
+      },
+      "protocol": "1.0/1.5/3.0 kW PMSMs at 200 Hz, 100 windows/motor (stride 3000 raw pts from idx 10000). Native 180-deg reversed phase-A Hioki CT in raw 1.5kW/3.0kW TDMS files audited on Classes 22-27; aligned files audited on Class 0."
+    },
+    {
+      "name": "Sevilla 2-MW Typhoon HIL606",
+      "doi_or_url": "https://doi.org/10.5281/zenodo.20484338",
+      "sampling_hz": 1000,
+      "window_ms": 20,
+      "windows": {
+        "hlt_and_7grid": 3500,
+        "open_phase_3leg_cid13_15": 2036,
+        "daq_overflow": 449,
+        "cid46_stiff_grid_single_igbt_audit": 1948
+      },
+      "protocol": "Valid frames (1 A < max|i| < 50 kA, id_mea=2): 2000 healthy (cid=0) + 1500 grid disturbances (cid in {12,20,21,31,39,40,41}) for non-switch specificity; 2036 steady open-phase frames (cid in {13,14,15}, min_ph_rms/max_ph_rms < 0.25) mapped to Classes {7,16,21}; 449 DAQ overflow frames (max|i| >= 50 kA) audited on Classes 22-27; 1948 cid=46 frames audited directly for active-grid diode-freewheeling boundary."
+    },
+    {
+      "name": "EU H2020 SUPER PV 20-kHz Prototype",
+      "doi_or_url": "https://doi.org/10.5281/zenodo.7362941",
+      "sampling_hz": 20000,
+      "window_ms": [
+        25,
+        20
+      ],
+      "stride_ms": 0.5,
+      "streams": 2,
+      "protocol": "Continuous Armed=1 recordings Test_SAH (S_AH -> Class 1 T1, 7.9-ms pure OCF) and Test_SAL (S_AL -> Class 2 T2, 18.7-ms pure OCF), native current polarity, zero recalibration."
+    }
+  ]
+}

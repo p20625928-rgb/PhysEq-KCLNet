@@ -1,0 +1,115 @@
+{
+  "benchmark_name": "Hard-InvDG-28",
+  "num_classes": 28,
+  "class_names": [
+    "Normal",
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "T1+T2",
+    "T1+T3",
+    "T1+T4",
+    "T1+T5",
+    "T1+T6",
+    "T2+T3",
+    "T2+T4",
+    "T2+T5",
+    "T2+T6",
+    "T3+T4",
+    "T3+T5",
+    "T3+T6",
+    "T4+T5",
+    "T4+T6",
+    "T5+T6",
+    "SG_A",
+    "SG_B",
+    "SG_C",
+    "SB_A",
+    "SB_B",
+    "SB_C"
+  ],
+  "random_seeds": [
+    42,
+    102,
+    202,
+    302,
+    402
+  ],
+  "window_policy": "Exactly 1 causal 25-ms window per independent Simulink trajectory (zero trajectory overlap between train and test)",
+  "train_test_waveform_hash_overlap": 0,
+  "splits": {
+    "S0_train": {
+      "domain_id": 0,
+      "windows": 560,
+      "per_class": 20,
+      "operating_point": "600 rpm, 2 N.m, 311 V, t_dead=0"
+    },
+    "S1_train": {
+      "domain_id": 1,
+      "windows": 560,
+      "per_class": 20,
+      "operating_point": "1000 rpm, 5 N.m, 311 V, t_dead=0"
+    },
+    "S2_train": {
+      "domain_id": 2,
+      "windows": 560,
+      "per_class": 20,
+      "operating_point": "1500 rpm, 10 N.m, 311 V, t_dead=0"
+    },
+    "Hard-T1_test": {
+      "domain_id": 3,
+      "windows": 560,
+      "per_class": 20,
+      "operating_point": "420 rpm (28 Hz, 0.70 T0), 0.6 N.m, 240 V, Rs+46%, Ls-33%, J+50%, t_dead=4 us"
+    },
+    "Hard-T2_test": {
+      "domain_id": 4,
+      "windows": 700,
+      "per_class": 25,
+      "operating_point": "550<->1350 rpm chirp + 1.5<->7.5 N.m (5x bidirectional step), 311 V, t_dead=3 us"
+    },
+    "Hard-T3_test": {
+      "domain_id": 5,
+      "windows": 700,
+      "per_class": 25,
+      "note": "Hard-T2 trajectories + 3 dB AWGN + 3.5% (4x) impulsive EMI + +/-2% gain drift (RNG seed 2026)"
+    },
+    "Hard-0dB_stress": {
+      "domain_id": 5,
+      "windows": 700,
+      "per_class": 25,
+      "note": "Hard-T2 trajectories + 0 dB AWGN + 5.0% (5x) impulsive EMI (RNG seed 2026)"
+    },
+    "Online_4x_Load_Step": {
+      "torque_step_nm": "2.0 -> 8.0 N.m (4x, +300%)",
+      "streams": 2,
+      "frames_per_stream": 361,
+      "stride_ms": 0.5,
+      "fault_classes": [
+        "T1 (Class 1)",
+        "T1+T4 (Class 9)"
+      ],
+      "step_time_ms": 120.0,
+      "fault_time_ms": 200.0
+    }
+  },
+  "total_unique_simulink_trajectories": 2940,
+  "total_benchmark_instances_incl_T3": 3640,
+  "training_protocol": {
+    "epochs": 55,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0002,
+    "grad_clip": 5.0,
+    "scheduler": "CosineAnnealingLR(T_max=55)",
+    "label_smoothing": 0.05,
+    "batch_size_2view": 64,
+    "batch_size_1view": 96,
+    "lr_physeq_and_parkpolar": 0.002,
+    "lr_other_baselines": 0.0018,
+    "source_augmentation": "time scale [0.75, 1.30]x (p=0.5), channel gain +/-3%, global scale +/-6%, AWGN 10-28 dB (p=0.65), zero synthetic spikes",
+    "checkpoint_selection": "Final epoch (epoch 55); zero target-domain validation or early stopping"
+  }
+}

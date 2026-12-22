@@ -1,0 +1,93 @@
+{
+  "dataset": "Sevilla 2-MW Typhoon HIL606 (Zenodo 20484338, id_mea=2)",
+  "class_id": 46,
+  "official_label": "Blocking of one IGBT in open state (undifferentiated across T1-T6)",
+  "num_total_frames": 1948,
+  "num_valid_frames": 1948,
+  "waveform_physics_comparison": {
+    "healthy_cid0_n2000": {
+      "zero_clamp_ratio_abs_lt_0p08_median": [
+        0.0547,
+        0.0391,
+        0.0508
+      ],
+      "abs_dc_mean_pu_median": [
+        0.0393,
+        0.0088,
+        0.0478
+      ],
+      "pos_neg_asymmetry_median": [
+        0.0315,
+        0.0035,
+        0.0468
+      ],
+      "i0_rms_median": 0.0
+    },
+    "single_igbt_cid46_n1948": {
+      "zero_clamp_ratio_abs_lt_0p08_median": [
+        0.0469,
+        0.0508,
+        0.0469
+      ],
+      "abs_dc_mean_pu_median": [
+        0.2515,
+        0.2478,
+        0.213
+      ],
+      "pos_neg_asymmetry_median": [
+        0.3194,
+        0.4404,
+        0.2508
+      ],
+      "i0_rms_median": 0.0
+    },
+    "physical_finding": "Stiff 690-V active grid sustains continuous reverse-diode freewheeling without half-cycle zero-clamping plateaus (zero-clamp ratio 4.7%-5.1% matches healthy 3.9%-5.5%), producing continuous DC-shifted three-phase sinusoids under KCL (i0=0). Moreover, cid=46 pools all six switches without per-switch labels."
+  },
+  "five_seed_predictions_pct": {
+    "Park-Polar": {
+      "healthy_pct": 19.82,
+      "switch_1_21_pct": 0.0,
+      "sensor_22_27_pct": 80.18
+    },
+    "Liu-TransNet": {
+      "healthy_pct": 100.0,
+      "switch_1_21_pct": 0.0,
+      "sensor_22_27_pct": 0.0
+    },
+    "STLNet-SymAug": {
+      "healthy_pct": 82.04,
+      "switch_1_21_pct": 17.86,
+      "sensor_22_27_pct": 0.09
+    },
+    "ResNet1D": {
+      "healthy_pct": 100.0,
+      "switch_1_21_pct": 0.0,
+      "sensor_22_27_pct": 0.0
+    },
+    "DANN": {
+      "healthy_pct": 100.0,
+      "switch_1_21_pct": 0.0,
+      "sensor_22_27_pct": 0.0
+    },
+    "DMDGN": {
+      "healthy_pct": 100.0,
+      "switch_1_21_pct": 0.0,
+      "sensor_22_27_pct": 0.0
+    },
+    "PatchTST": {
+      "healthy_pct": 90.76,
+      "switch_1_21_pct": 7.86,
+      "sensor_22_27_pct": 1.38
+    },
+    "DANN+GN+Sym": {
+      "healthy_pct": 100.0,
+      "switch_1_21_pct": 0.0,
+      "sensor_22_27_pct": 0.0
+    },
+    "PhysEq-KCLNet": {
+      "healthy_pct": 100.0,
+      "switch_1_21_pct": 0.0,
+      "sensor_22_27_pct": 0.0
+    }
+  }
+}
